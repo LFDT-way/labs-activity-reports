@@ -1,8 +1,8 @@
 # Labs to Evaluate
 
-**Report date: 2026-12-03 (based on [activity.md](activity.md) generated 2026-12-03 00:33:04 UTC)**
+**Report date: 2026-12-04 (based on [activity.md](activity.md) generated 2026-12-04 00:35:47 UTC)**
 
-Labs listed here have had **no activity in the last three months** (no activity since 2026-09-03), but have had activity within the last six months. These labs should be evaluated for continued viability. Labs with no activity for more than six months are escalated to [at-risk.md](at-risk.md) and are not repeated here.
+Labs listed here have had **no activity in the last three months** (no activity since 2026-09-04), but have had activity within the last six months. These labs should be evaluated for continued viability. Labs with no activity for more than six months are escalated to [at-risk.md](at-risk.md) and are not repeated here.
 
 A lab's "most recent activity" is the latest of the last commit push, pull request update, or issue update across all of its tracked repositories, as reported in [activity.md](activity.md).
 
@@ -11,7 +11,7 @@ A lab's "most recent activity" is the latest of the last commit push, pull reque
 | IPRAM | 2026-06-23 10:16:26 | 3 |
 | Sigvelis | 2026-06-25 04:12:27 | 1 |
 | ChainLaunch | 2026-07-17 10:06:41 | 1 |
-| Yui | 2026-07-28 04:51:57 | 5 |
+| Onboarding Diagnostics | 2026-09-03 09:21:27 | 1 |
 
 ## IPRAM
 
@@ -33,12 +33,8 @@ A lab's "most recent activity" is the latest of the last commit push, pull reque
 | :--- | :--- | :--- |
 | LF-Decentralized-Trust-labs/chaindeploy | 2026-07-17 10:06:41 | [github.com/LF-Decentralized-Trust-labs/chaindeploy](https://github.com/LF-Decentralized-Trust-labs/chaindeploy) |
 
-## Yui
+## Onboarding Diagnostics
 
 | Repository | Last Activity | Link |
 | :--- | :--- | :--- |
-| hyperledger-labs/yui-relayer | 2026-07-28 04:51:57 | [github.com/hyperledger-labs/yui-relayer](https://github.com/hyperledger-labs/yui-relayer) |
-| hyperledger-labs/yui-ibc-solidity | 2025-03-11 10:42:20 | [github.com/hyperledger-labs/yui-ibc-solidity](https://github.com/hyperledger-labs/yui-ibc-solidity) |
-| hyperledger-labs/yui-docs | 2024-03-09 17:54:00 | [github.com/hyperledger-labs/yui-docs](https://github.com/hyperledger-labs/yui-docs) |
-| hyperledger-labs/yui-corda-ibc | 2023-05-22 06:32:16 | [github.com/hyperledger-labs/yui-corda-ibc](https://github.com/hyperledger-labs/yui-corda-ibc) |
-| hyperledger-labs/yui-fabric-ibc | 2023-05-11 20:41:36 | [github.com/hyperledger-labs/yui-fabric-ibc](https://github.com/hyperledger-labs/yui-fabric-ibc) |
+| LF-Decentralized-Trust-labs/onboard-diagnostics | 2026-09-03 09:21:27 | [github.com/LF-Decentralized-Trust-labs/onboard-diagnostics](https://github.com/LF-Decentralized-Trust-labs/onboard-diagnostics) |
