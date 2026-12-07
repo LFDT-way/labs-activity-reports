@@ -81,6 +81,7 @@ Open `[Lab Onboarding]` issues. A lab here may have no repository yet, or a seed
 | [#33](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/33) | OpenCrMS | `labs/approved/opencrms.md` | no |
 | [#34](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/34) | Circulattice | `labs/approved/circulattice.md` | no |
 | [#35](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/35) | VC Profile Validator | `labs/approved/vc-profile-validator.md` | no |
+| [#38](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/38) | Neutral Trust Infrastructure | _no matching page_ | unknown |
 
 
 ## Proposals under review
@@ -90,4 +91,5 @@ Not yet approved, so normally no repository to track.
 
 | Issue | Proposal | Labels |
 | :--- | :--- | :--- |
-| [#36](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/36) | Neutral Trust Infrastructure | New Proposal, Steward Review |
+| [#39](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/39) | On-chain Permissioning Plugin | New Proposal, Steward Review |
+| [#41](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/41) | SD-JWT Rust (migration from OWF) | New Proposal, Steward Review |
