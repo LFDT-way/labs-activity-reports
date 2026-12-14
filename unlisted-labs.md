@@ -93,3 +93,4 @@ Not yet approved, so normally no repository to track.
 | :--- | :--- | :--- |
 | [#39](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/39) | On-chain Permissioning Plugin | New Proposal, Steward Review |
 | [#41](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/41) | SD-JWT Rust (migration from OWF) | New Proposal, Steward Review |
+| [#43](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/43) | SD-JWT .NET | _none_ |
