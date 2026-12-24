@@ -1,8 +1,8 @@
 # At-Risk Labs
 
-**Report date: 2026-12-23 (based on [activity.md](activity.md) generated 2026-12-23 00:20:59 UTC)**
+**Report date: 2026-12-24 (based on [activity.md](activity.md) generated 2026-12-24 00:21:11 UTC)**
 
-Labs listed here have had **no activity in the last six months** (no activity since 2026-06-23). These labs are considered at risk of being archived or retired.
+Labs listed here have had **no activity in the last six months** (no activity since 2026-06-24). These labs are considered at risk of being archived or retired.
 
 A lab's "most recent activity" is the latest of the last commit push, pull request update, or issue update across all of its tracked repositories, as reported in [activity.md](activity.md).
 
@@ -11,6 +11,7 @@ A lab's "most recent activity" is the latest of the last commit push, pull reque
 | Zkbk | 2026-02-19 20:28:52 | 1 |
 | Hyperledger Fabric Connector | 2026-03-13 07:46:21 | 1 |
 | Proof Of Process | 2026-05-02 12:50:05 | 1 |
+| IPRAM | 2026-06-23 10:16:26 | 3 |
 
 ## Zkbk
 
@@ -29,3 +30,11 @@ A lab's "most recent activity" is the latest of the last commit push, pull reque
 | Repository | Last Activity | Link |
 | :--- | :--- | :--- |
 | LF-Decentralized-Trust-labs/proof-of-process | 2026-05-02 12:50:05 | [github.com/LF-Decentralized-Trust-labs/proof-of-process](https://github.com/LF-Decentralized-Trust-labs/proof-of-process) |
+
+## IPRAM
+
+| Repository | Last Activity | Link |
+| :--- | :--- | :--- |
+| LFDT-IPRAM/docs | 2026-06-23 10:16:26 | [github.com/LFDT-IPRAM/docs](https://github.com/LFDT-IPRAM/docs) |
+| LFDT-IPRAM/impl | 2026-06-23 10:14:34 | [github.com/LFDT-IPRAM/impl](https://github.com/LFDT-IPRAM/impl) |
+| LFDT-IPRAM/spec | 2026-06-23 10:12:53 | [github.com/LFDT-IPRAM/spec](https://github.com/LFDT-IPRAM/spec) |
