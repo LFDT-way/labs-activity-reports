@@ -94,4 +94,6 @@ Not yet approved, so normally no repository to track.
 | [#39](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/39) | On-chain Permissioning Plugin | Approved, New Proposal |
 | [#41](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/41) | SD-JWT Rust (migration from OWF) | New Proposal, Steward Review |
 | [#43](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/43) | SD-JWT .NET | New Proposal, Steward Review |
-| [#45](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45) | URACE | New Proposal, Steward Review |
+| [#45](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/45) | Trusted AI Assets Lab | New Proposal, Steward Review |
+| [#47](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/47) | <Némo> | New Proposal, Steward Review |
+| [#49](https://github.com/LF-Decentralized-Trust/lab-proposals/issues/49) | PQC Learning Group | New Proposal, Steward Review |
