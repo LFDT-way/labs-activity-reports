@@ -1,8 +1,8 @@
 # At-Risk Labs
 
-**Report date: 2026-12-29 (based on [activity.md](activity.md) generated 2026-12-29 00:25:16 UTC)**
+**Report date: 2026-12-30 (based on [activity.md](activity.md) generated 2026-12-30 00:21:33 UTC)**
 
-Labs listed here have had **no activity in the last six months** (no activity since 2026-06-29). These labs are considered at risk of being archived or retired.
+Labs listed here have had **no activity in the last six months** (no activity since 2026-06-30). These labs are considered at risk of being archived or retired.
 
 A lab's "most recent activity" is the latest of the last commit push, pull request update, or issue update across all of its tracked repositories, as reported in [activity.md](activity.md).
 
