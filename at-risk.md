@@ -1,6 +1,6 @@
 # At-Risk Labs
 
-**Report date: 2026-12-30 (based on [activity.md](activity.md) generated 2026-12-30 00:21:33 UTC)**
+**Report date: 2026-12-31 (based on [activity.md](activity.md) generated 2026-12-31 00:21:26 UTC)**
 
 Labs listed here have had **no activity in the last six months** (no activity since 2026-06-30). These labs are considered at risk of being archived or retired.
 

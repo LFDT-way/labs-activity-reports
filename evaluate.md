@@ -1,6 +1,6 @@
 # Labs to Evaluate
 
-**Report date: 2026-12-30 (based on [activity.md](activity.md) generated 2026-12-30 00:21:33 UTC)**
+**Report date: 2026-12-31 (based on [activity.md](activity.md) generated 2026-12-31 00:21:26 UTC)**
 
 Labs listed here have had **no activity in the last three months** (no activity since 2026-09-30), but have had activity within the last six months. These labs should be evaluated for continued viability. Labs with no activity for more than six months are escalated to [at-risk.md](at-risk.md) and are not repeated here.
 
